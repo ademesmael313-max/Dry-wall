@@ -4,6 +4,11 @@ import android.content.Context
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.preferencesDataStore
+import androidx.room.Room
+import com.ceilingcraft.app.data.local.CeilingCraftDatabase
+import com.ceilingcraft.app.data.local.FavoriteDao
+import com.ceilingcraft.app.data.repository.DesignRepository
+import com.ceilingcraft.app.data.repository.LocalDesignRepository
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -22,4 +27,25 @@ object AppModule {
     fun providePreferencesDataStore(
         @ApplicationContext context: Context
     ): DataStore<Preferences> = context.dataStore
+
+    @Provides
+    @Singleton
+    fun provideDatabase(
+        @ApplicationContext context: Context
+    ): CeilingCraftDatabase {
+        return Room.databaseBuilder(
+            context,
+            CeilingCraftDatabase::class.java,
+            "ceiling_craft.db"
+        ).fallbackToDestructiveMigration().build()
+    }
+
+    @Provides
+    fun provideFavoriteDao(database: CeilingCraftDatabase): FavoriteDao = database.favoriteDao()
+
+    @Provides
+    @Singleton
+    fun provideDesignRepository(favoriteDao: FavoriteDao): DesignRepository {
+        return LocalDesignRepository(favoriteDao)
+    }
 }

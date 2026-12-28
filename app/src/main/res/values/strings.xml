@@ -58,4 +58,44 @@
     <!-- Accessibility -->
     <string name="cd_back">Navigate back</string>
     <string name="cd_settings_theme_option">Select %1$s theme</string>
+    <string name="cd_share">Share design</string>
+    <string name="cd_favorite_add">Save to favorites</string>
+    <string name="cd_favorite_remove">Remove from favorites</string>
+    <string name="cd_play_video">Watch how-to video</string>
+    <string name="cd_design_photo">Design photo %1$d of %2$d</string>
+
+    <!-- Home -->
+    <string name="home_greeting">CeilingCraft</string>
+    <string name="home_subtitle">Architectural drywall ceilings</string>
+    <string name="home_featured">Featured</string>
+    <string name="home_browse_all">All Designs</string>
+    <string name="home_filter_all">All</string>
+    <string name="home_empty_title">No matching designs</string>
+    <string name="home_empty_body">Try clearing your room or style filter to explore all ceiling designs.</string>
+    <string name="home_reset_filters">Reset filters</string>
+    <string name="badge_placeholder">Sample</string>
+
+    <!-- Detail -->
+    <string name="detail_watch_video">Watch how-to video</string>
+    <string name="detail_watch_video_sub">Sample build walkthrough • Fullscreen player</string>
+    <string name="detail_difficulty">Difficulty</string>
+    <string name="detail_estimated_time">Est. time</string>
+    <string name="detail_room">Room</string>
+    <string name="detail_style">Style</string>
+    <string name="detail_materials">Materials list</string>
+    <string name="detail_tools">Tools list</string>
+    <string name="detail_steps">Build steps</string>
+    <string name="detail_safety_tips">Safety tips</string>
+    <string name="detail_related">Related designs</string>
+    <string name="detail_not_found_title">Design not found</string>
+    <string name="detail_not_found_body">This design may have been removed. Return home to keep browsing.</string>
+    <string name="detail_share_text">Check out %1$s (%2$s • %3$s) on CeilingCraft!</string>
+
+    <!-- Video player -->
+    <string name="video_title">How-to Video</string>
+    <string name="video_sample_label">Sample placeholder video</string>
+    <string name="video_speed_label">Speed: %1$s</string>
+    <string name="video_error_title">Video unavailable</string>
+    <string name="video_error_body">Could not load the video stream. Check your internet connection and try again.</string>
+    <string name="video_retry">Retry</string>
 </resources>
