@@ -30,6 +30,13 @@ sealed class Screen(val route: String) {
     data object VideoPlayer : Screen("video/{designId}") {
         fun createRoute(designId: String): String = "video/$designId"
     }
+
+    data object AdminLogin : Screen("admin/login")
+    data object AdminDashboard : Screen("admin/dashboard")
+    data object AdminDesignForm : Screen("admin/design?designId={designId}") {
+        fun createRoute(designId: String? = null): String =
+            if (designId == null) "admin/design" else "admin/design?designId=$designId"
+    }
 }
 
 data class BottomNavItem(

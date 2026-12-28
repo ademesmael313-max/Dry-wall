@@ -41,7 +41,8 @@ import com.ceilingcraft.app.ui.theme.LocalSpacing
 @Composable
 fun SettingsScreen(
     themeMode: ThemeMode,
-    onThemeModeChange: (ThemeMode) -> Unit
+    onThemeModeChange: (ThemeMode) -> Unit,
+    onOpenAdmin: () -> Unit = {}
 ) {
     val spacing = LocalSpacing.current
     val context = LocalContext.current
@@ -166,7 +167,7 @@ fun SettingsScreen(
                             versionTapCount += 1
                             if (versionTapCount >= 7) {
                                 versionTapCount = 0
-                                Toast.makeText(context, adminHint, Toast.LENGTH_SHORT).show()
+                                onOpenAdmin()
                             }
                         }
                         .padding(vertical = 4.dp)
