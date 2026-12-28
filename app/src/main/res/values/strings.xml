@@ -162,4 +162,34 @@
     <string name="admin_form_save">Save design</string>
     <string name="admin_form_saved">Design saved</string>
     <string name="admin_form_error_required">Title (min 3 chars) and description are required.</string>
+
+    <!-- Request this design -->
+    <string name="request_this_design_cta">Request this design</string>
+    <string name="request_code_format">Code: %1$s</string>
+    <string name="request_privacy_note">Optional details stay on your device and are only placed into the message you send.</string>
+    <string name="request_name_label">Your name (optional)</string>
+    <string name="request_length_label">Length m (optional)</string>
+    <string name="request_width_label">Width m (optional)</string>
+    <string name="request_location_label">Location (optional)</string>
+    <string name="request_note_label">Note (optional)</string>
+    <string name="request_whatsapp">WhatsApp</string>
+    <string name="request_telegram">Telegram</string>
+    <string name="request_phone_call">Phone call</string>
+    <string name="cd_request_whatsapp">Request this design on WhatsApp</string>
+    <string name="cd_request_telegram">Request this design on Telegram</string>
+    <string name="cd_request_phone">Call about this design</string>
+    <string name="request_app_missing_title">%1$s not available</string>
+    <string name="request_app_missing_body">Could not open %1$s on this device. You can copy the message or place a phone call instead.</string>
+    <string name="request_copy_message">Copy message</string>
+    <string name="request_copied_toast">Message copied to clipboard</string>
+    <string name="request_dialer_unavailable">No phone dialer app available on this device.</string>
+
+    <!-- Admin contact settings -->
+    <string name="contact_settings_title">Contact Settings</string>
+    <string name="contact_settings_subtitle">Configure which contact options appear in "Request this design". Any disabled or empty option is hidden automatically.</string>
+    <string name="contact_whatsapp_label">WhatsApp number (digits, intl format)</string>
+    <string name="contact_telegram_label">Telegram username</string>
+    <string name="contact_phone_label">Phone number</string>
+    <string name="contact_settings_save">Save contact settings</string>
+    <string name="contact_settings_saved">Contact settings saved</string>
 </resources>

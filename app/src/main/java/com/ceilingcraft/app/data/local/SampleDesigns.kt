@@ -19,6 +19,7 @@ object SampleDesigns {
     val all: List<CeilingDesign> = listOf(
         CeilingDesign(
             id = "design-01",
+            code = "CC-101",
             title = "Warm Amber LED Cove Tray",
             description = "A clean single-step recessed tray ceiling with concealed warm 3000K LED strip channels around the perimeter. Ideal for creating soft ambient depth in modern living rooms.",
             room = RoomCategory.LIVING_ROOM,
@@ -64,6 +65,7 @@ object SampleDesigns {
         ),
         CeilingDesign(
             id = "design-02",
+            code = "CC-102",
             title = "Architectural Coffered Grid",
             description = "Deep geometric drywall coffers that add timeless architectural rhythm and acoustic softness to formal living rooms, halls, or executive offices.",
             room = RoomCategory.HALL,
@@ -106,6 +108,7 @@ object SampleDesigns {
         ),
         CeilingDesign(
             id = "design-03",
+            code = "CC-103",
             title = "Serene Floating Bedroom Tray",
             description = "A calm recessed center panel framed by a slim perimeter drop, giving bedrooms a soft hotel-suite feel while hiding curtain tracks cleanly.",
             room = RoomCategory.BEDROOM,
@@ -144,6 +147,7 @@ object SampleDesigns {
         ),
         CeilingDesign(
             id = "design-04",
+            code = "CC-104",
             title = "Minimal Flush Kitchen Plane",
             description = "Moisture-resistant flat gypsum ceiling with crisp shadow-line perimeters and recessed downlight cutouts tailored for bright, easy-to-clean kitchens.",
             room = RoomCategory.KITCHEN,
@@ -181,6 +185,7 @@ object SampleDesigns {
         ),
         CeilingDesign(
             id = "design-05",
+            code = "CC-105",
             title = "Sculpted Curved Wave Accent",
             description = "Flowing organic curves built with flexible 6.5mm gypsum board over curved stud tracks—a standout feature above dining areas or reception desks.",
             room = RoomCategory.COMMERCIAL,
@@ -220,6 +225,7 @@ object SampleDesigns {
         ),
         CeilingDesign(
             id = "design-06",
+            code = "CC-106",
             title = "Executive Linear Light Office",
             description = "Sleek modern office ceiling integrating recessed aluminum linear LED channels across a crisp matte white gypsum plane for glare-free workspace lighting.",
             room = RoomCategory.OFFICE,
@@ -256,6 +262,7 @@ object SampleDesigns {
         ),
         CeilingDesign(
             id = "design-07",
+            code = "CC-107",
             title = "Classic Crown Moulding Salon",
             description = "Timeless flat plasterboard ceiling accented with layered perimeter mouldings and a central medallion frame, blending traditional proportion with drywall speed.",
             room = RoomCategory.LIVING_ROOM,
@@ -292,6 +299,7 @@ object SampleDesigns {
         ),
         CeilingDesign(
             id = "design-08",
+            code = "CC-108",
             title = "Rhythmic Corridor Baffle Cove",
             description = "A sleek narrow-corridor ceiling using alternating recessed light slots to elongate the hallway and guide movement smoothly between rooms.",
             room = RoomCategory.CORRIDOR,
