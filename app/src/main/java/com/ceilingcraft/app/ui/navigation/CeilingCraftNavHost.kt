@@ -27,10 +27,13 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.ceilingcraft.app.R
 import com.ceilingcraft.app.data.preferences.ThemeMode
+import com.ceilingcraft.app.ui.screens.detail.DesignDetailScreen
+import com.ceilingcraft.app.ui.screens.home.HomeScreen
 import com.ceilingcraft.app.ui.screens.onboarding.OnboardingScreen
 import com.ceilingcraft.app.ui.screens.placeholder.PlaceholderScreen
 import com.ceilingcraft.app.ui.screens.settings.SettingsScreen
 import com.ceilingcraft.app.ui.screens.splash.SplashScreen
+import com.ceilingcraft.app.ui.screens.video.VideoPlayerScreen
 import com.ceilingcraft.app.ui.theme.CeilingCraftMotion
 import com.ceilingcraft.app.ui.theme.rememberAnimationsEnabled
 
@@ -146,9 +149,10 @@ fun CeilingCraftNavHost(
             }
 
             composable(Screen.Home.route) {
-                PlaceholderScreen(
-                    title = stringResource(R.string.placeholder_home_title),
-                    body = stringResource(R.string.placeholder_home_body)
+                HomeScreen(
+                    onDesignClick = { designId ->
+                        navController.navigate(Screen.DesignDetail.createRoute(designId))
+                    }
                 )
             }
 
@@ -184,19 +188,25 @@ fun CeilingCraftNavHost(
                 route = Screen.DesignDetail.route,
                 arguments = listOf(navArgument("designId") { type = NavType.StringType })
             ) {
-                PlaceholderScreen(
-                    title = stringResource(R.string.placeholder_detail_title),
-                    body = stringResource(R.string.placeholder_detail_body)
+                DesignDetailScreen(
+                    onBack = { navController.popBackStack() },
+                    onWatchVideo = { designId ->
+                        navController.navigate(Screen.VideoPlayer.createRoute(designId))
+                    },
+                    onRelatedClick = { relatedId ->
+                        navController.navigate(Screen.DesignDetail.createRoute(relatedId))
+                    }
                 )
             }
 
             composable(
                 route = Screen.VideoPlayer.route,
                 arguments = listOf(navArgument("designId") { type = NavType.StringType })
-            ) {
-                PlaceholderScreen(
-                    title = stringResource(R.string.placeholder_video_title),
-                    body = stringResource(R.string.placeholder_video_body)
+            ) { backStackEntry ->
+                val designId = backStackEntry.arguments?.getString("designId").orEmpty()
+                VideoPlayerScreen(
+                    designId = designId,
+                    onBack = { navController.popBackStack() }
                 )
             }
         }
