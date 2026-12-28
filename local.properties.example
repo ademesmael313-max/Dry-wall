@@ -1,0 +1,9 @@
+# Copy this file to local.properties and fill in your values.
+# Android Studio automatically sets sdk.dir when you open the project.
+# Do NOT commit local.properties to version control.
+
+# sdk.dir=/path/to/your/Android/Sdk
+
+# Added in Phase 4 (Supabase backend — never put the service_role key here!)
+# SUPABASE_URL=https://your-project-ref.supabase.co
+# SUPABASE_PUBLISHABLE_KEY=your-anon-publishable-key
