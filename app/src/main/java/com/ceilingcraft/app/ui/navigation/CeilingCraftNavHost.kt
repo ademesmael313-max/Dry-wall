@@ -27,6 +27,9 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.ceilingcraft.app.R
 import com.ceilingcraft.app.data.preferences.ThemeMode
+import com.ceilingcraft.app.ui.screens.admin.AdminDashboardScreen
+import com.ceilingcraft.app.ui.screens.admin.AdminDesignFormScreen
+import com.ceilingcraft.app.ui.screens.admin.AdminLoginScreen
 import com.ceilingcraft.app.ui.screens.calculator.CalculatorScreen
 import com.ceilingcraft.app.ui.screens.detail.DesignDetailScreen
 import com.ceilingcraft.app.ui.screens.favorites.FavoritesScreen
@@ -190,7 +193,51 @@ fun CeilingCraftNavHost(
             composable(Screen.Settings.route) {
                 SettingsScreen(
                     themeMode = themeMode,
-                    onThemeModeChange = onThemeModeChange
+                    onThemeModeChange = onThemeModeChange,
+                    onOpenAdmin = {
+                        navController.navigate(Screen.AdminLogin.route)
+                    }
+                )
+            }
+
+            composable(Screen.AdminLogin.route) {
+                AdminLoginScreen(
+                    onBack = { navController.popBackStack() },
+                    onLoginSuccess = {
+                        navController.navigate(Screen.AdminDashboard.route) {
+                            popUpTo(Screen.AdminLogin.route) { inclusive = true }
+                        }
+                    }
+                )
+            }
+
+            composable(Screen.AdminDashboard.route) {
+                AdminDashboardScreen(
+                    onBack = { navController.popBackStack() },
+                    onAddDesign = {
+                        navController.navigate(Screen.AdminDesignForm.createRoute(null))
+                    },
+                    onEditDesign = { id ->
+                        navController.navigate(Screen.AdminDesignForm.createRoute(id))
+                    }
+                )
+            }
+
+            composable(
+                route = Screen.AdminDesignForm.route,
+                arguments = listOf(
+                    navArgument("designId") {
+                        type = NavType.StringType
+                        nullable = true
+                        defaultValue = null
+                    }
+                )
+            ) { backStackEntry ->
+                val designId = backStackEntry.arguments?.getString("designId")
+                AdminDesignFormScreen(
+                    designId = designId,
+                    onBack = { navController.popBackStack() },
+                    onSaved = { navController.popBackStack() }
                 )
             }
 

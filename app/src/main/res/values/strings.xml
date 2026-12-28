@@ -132,4 +132,34 @@
     <string name="calculator_item_compound">Joint compound</string>
     <string name="calculator_formulas_title">Formulas &amp; assumptions</string>
     <string name="calculator_formulas_body">• Area = Length × Width; Perimeter = 2 × (Length + Width)\n• Standard gypsum board = 1.2m × 2.5m (3.0 m² per board)\n• CD 60/27 main profiles spaced at 0.6m centers (3.0m lengths)\n• UD 28/27 perimeter track in 3.0m lengths\n• Hangers ≈ 1.2 per m²; Screws ≈ 18 per m²\n• Joint compound ≈ 0.45 kg per m² (3 light coats)\n• Selected waste % is applied before rounding up.</string>
+
+    <!-- Admin -->
+    <string name="admin_login_title">Admin Login</string>
+    <string name="admin_login_subtitle">Sign in with your Supabase admin account to manage designs.</string>
+    <string name="admin_supabase_not_configured">Supabase keys are not set in local.properties yet. Previewing Admin UI in local demo mode.</string>
+    <string name="admin_email_label">Email</string>
+    <string name="admin_password_label">Password</string>
+    <string name="admin_login_button">Sign in</string>
+    <string name="admin_login_error_validation">Enter a valid email and a password of at least 6 characters.</string>
+    <string name="admin_dashboard_title">Manage Designs</string>
+    <string name="admin_add_design">Add design</string>
+    <string name="admin_edit_design">Edit design</string>
+    <string name="admin_delete_design">Delete</string>
+    <string name="admin_cancel">Cancel</string>
+    <string name="admin_status_published">Published</string>
+    <string name="admin_status_draft">Draft</string>
+    <string name="admin_delete_confirm_title">Delete design?</string>
+    <string name="admin_delete_confirm_body">Remove "%1$s" from the catalog?</string>
+    <string name="admin_form_title_label">Design title</string>
+    <string name="admin_form_desc_label">Description</string>
+    <string name="admin_form_materials_label">Materials (one per line)</string>
+    <string name="admin_form_tools_label">Tools (one per line)</string>
+    <string name="admin_form_add_step">Add step</string>
+    <string name="admin_form_pick_photos">Photos (%1$d)</string>
+    <string name="admin_form_pick_video">Pick video</string>
+    <string name="admin_form_video_selected">Video selected</string>
+    <string name="admin_form_uploading">Uploading media… %1$d%%</string>
+    <string name="admin_form_save">Save design</string>
+    <string name="admin_form_saved">Design saved</string>
+    <string name="admin_form_error_required">Title (min 3 chars) and description are required.</string>
 </resources>
