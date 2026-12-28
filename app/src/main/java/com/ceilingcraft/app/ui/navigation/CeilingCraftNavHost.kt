@@ -27,10 +27,12 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.ceilingcraft.app.R
 import com.ceilingcraft.app.data.preferences.ThemeMode
+import com.ceilingcraft.app.ui.screens.calculator.CalculatorScreen
 import com.ceilingcraft.app.ui.screens.detail.DesignDetailScreen
+import com.ceilingcraft.app.ui.screens.favorites.FavoritesScreen
 import com.ceilingcraft.app.ui.screens.home.HomeScreen
 import com.ceilingcraft.app.ui.screens.onboarding.OnboardingScreen
-import com.ceilingcraft.app.ui.screens.placeholder.PlaceholderScreen
+import com.ceilingcraft.app.ui.screens.search.SearchScreen
 import com.ceilingcraft.app.ui.screens.settings.SettingsScreen
 import com.ceilingcraft.app.ui.screens.splash.SplashScreen
 import com.ceilingcraft.app.ui.screens.video.VideoPlayerScreen
@@ -157,24 +159,32 @@ fun CeilingCraftNavHost(
             }
 
             composable(Screen.Search.route) {
-                PlaceholderScreen(
-                    title = stringResource(R.string.placeholder_search_title),
-                    body = stringResource(R.string.placeholder_search_body)
+                SearchScreen(
+                    onDesignClick = { designId ->
+                        navController.navigate(Screen.DesignDetail.createRoute(designId))
+                    }
                 )
             }
 
             composable(Screen.Favorites.route) {
-                PlaceholderScreen(
-                    title = stringResource(R.string.placeholder_favorites_title),
-                    body = stringResource(R.string.placeholder_favorites_body)
+                FavoritesScreen(
+                    onDesignClick = { designId ->
+                        navController.navigate(Screen.DesignDetail.createRoute(designId))
+                    },
+                    onExploreClick = {
+                        navController.navigate(Screen.Home.route) {
+                            popUpTo(navController.graph.findStartDestination().id) {
+                                saveState = true
+                            }
+                            launchSingleTop = true
+                            restoreState = true
+                        }
+                    }
                 )
             }
 
             composable(Screen.Calculator.route) {
-                PlaceholderScreen(
-                    title = stringResource(R.string.placeholder_calculator_title),
-                    body = stringResource(R.string.placeholder_calculator_body)
-                )
+                CalculatorScreen()
             }
 
             composable(Screen.Settings.route) {
