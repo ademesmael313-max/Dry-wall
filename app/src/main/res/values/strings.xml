@@ -192,4 +192,24 @@
     <string name="contact_phone_label">Phone number</string>
     <string name="contact_settings_save">Save contact settings</string>
     <string name="contact_settings_saved">Contact settings saved</string>
+
+    <!-- DXF Import & Viewer (Phase 1) -->
+    <string name="dxf_open_from_calculator">Import DXF Floor Plan</string>
+    <string name="dxf_title">DXF Floor Plan</string>
+    <string name="dxf_pick_file">Choose ASCII DXF file</string>
+    <string name="dxf_empty_title">Import a DXF drawing</string>
+    <string name="dxf_empty_body">Pick an ASCII DXF floor plan from your phone. Everything is parsed offline with no storage permission required.</string>
+    <string name="dxf_binary_title">DWG or Binary DXF detected</string>
+    <string name="dxf_binary_body">Please open this drawing in AutoCAD and use Save As → DXF (choose ASCII DXF format), then try importing again.</string>
+    <string name="dxf_parsing_progress">Parsing drawing… %1$d%%</string>
+    <string name="dxf_units_label">Units:</string>
+    <string name="dxf_layers_label">Layers:</string>
+    <string name="dxf_fit_screen">Fit to screen</string>
+    <string name="dxf_calibrate">Calibrate scale</string>
+    <string name="dxf_calibrate_body">Enter the drawing length of a known wall and its real-world length in meters to adjust the scale factor.</string>
+    <string name="dxf_calibrate_measured_label">Measured length (%1$s)</string>
+    <string name="dxf_calibrate_real_label">Real length (m)</string>
+    <string name="dxf_calibrate_apply">Apply</string>
+    <string name="dxf_skipped_format">Skipped %1$d unsupported entities (%2$s)</string>
+    <string name="dxf_phase1_hint">Phase 1: Pan, zoom, toggle layers, confirm units, and calibrate scale. Room selection &amp; material takeoff follow in Phase 2.</string>
 </resources>

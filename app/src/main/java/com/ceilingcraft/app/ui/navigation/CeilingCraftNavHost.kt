@@ -33,6 +33,7 @@ import com.ceilingcraft.app.ui.screens.admin.AdminDesignFormScreen
 import com.ceilingcraft.app.ui.screens.admin.AdminLoginScreen
 import com.ceilingcraft.app.ui.screens.calculator.CalculatorScreen
 import com.ceilingcraft.app.ui.screens.detail.DesignDetailScreen
+import com.ceilingcraft.app.ui.screens.dxf.DxfImportScreen
 import com.ceilingcraft.app.ui.screens.favorites.FavoritesScreen
 import com.ceilingcraft.app.ui.screens.home.HomeScreen
 import com.ceilingcraft.app.ui.screens.onboarding.OnboardingScreen
@@ -188,7 +189,17 @@ fun CeilingCraftNavHost(
             }
 
             composable(Screen.Calculator.route) {
-                CalculatorScreen()
+                CalculatorScreen(
+                    onImportDxfClick = {
+                        navController.navigate(Screen.DxfImport.route)
+                    }
+                )
+            }
+
+            composable(Screen.DxfImport.route) {
+                DxfImportScreen(
+                    onBack = { navController.popBackStack() }
+                )
             }
 
             composable(Screen.Settings.route) {
