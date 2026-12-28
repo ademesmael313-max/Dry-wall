@@ -98,4 +98,38 @@
     <string name="video_error_title">Video unavailable</string>
     <string name="video_error_body">Could not load the video stream. Check your internet connection and try again.</string>
     <string name="video_retry">Retry</string>
+
+    <!-- Search -->
+    <string name="search_title">Search</string>
+    <string name="search_placeholder">Search by name, room, or style…</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="search_empty_title">No designs found</string>
+    <string name="search_empty_body">Try a different keyword or clear your active filters.</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Saved</string>
+    <string name="favorites_subtitle">Available offline anytime</string>
+    <string name="favorites_empty_title">No saved designs yet</string>
+    <string name="favorites_empty_body">Tap the heart icon on any ceiling design to save it for quick offline reference.</string>
+    <string name="favorites_explore_cta">Explore designs</string>
+
+    <!-- Calculator -->
+    <string name="calculator_title">Calculator</string>
+    <string name="calculator_subtitle">Metric drywall ceiling material estimator</string>
+    <string name="calculator_length_label">Length (m)</string>
+    <string name="calculator_width_label">Width (m)</string>
+    <string name="calculator_waste_label">Waste allowance</string>
+    <string name="calculator_invalid_input">Enter valid positive length and width values in meters to calculate materials.</string>
+    <string name="calculator_area_label">CEILING AREA</string>
+    <string name="calculator_perimeter_label">PERIMETER</string>
+    <string name="calculator_results_header">Estimated materials</string>
+    <string name="calculator_estimate_disclaimer">All figures are estimates rounded up to whole units. Confirm final quantities on site.</string>
+    <string name="calculator_item_boards">Gypsum boards (1200×2500mm)</string>
+    <string name="calculator_item_cd">CD 60/27 profiles (3m)</string>
+    <string name="calculator_item_ud">UD 28/27 wall tracks (3m)</string>
+    <string name="calculator_item_hangers">Direct hangers</string>
+    <string name="calculator_item_screws">Drywall screws (25mm)</string>
+    <string name="calculator_item_compound">Joint compound</string>
+    <string name="calculator_formulas_title">Formulas &amp; assumptions</string>
+    <string name="calculator_formulas_body">• Area = Length × Width; Perimeter = 2 × (Length + Width)\n• Standard gypsum board = 1.2m × 2.5m (3.0 m² per board)\n• CD 60/27 main profiles spaced at 0.6m centers (3.0m lengths)\n• UD 28/27 perimeter track in 3.0m lengths\n• Hangers ≈ 1.2 per m²; Screws ≈ 18 per m²\n• Joint compound ≈ 0.45 kg per m² (3 light coats)\n• Selected waste % is applied before rounding up.</string>
 </resources>
