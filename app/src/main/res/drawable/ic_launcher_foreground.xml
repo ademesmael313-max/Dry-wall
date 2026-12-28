@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer ceiling slab -->
+    <path
+        android:fillColor="#FAF8F4"
+        android:pathData="M24,34 L84,34 L84,42 L24,42 Z" />
+    <!-- Middle stepped tray -->
+    <path
+        android:fillColor="#D4943A"
+        android:pathData="M31,48 L77,48 L77,55 L31,55 Z" />
+    <!-- Inner coffered layer -->
+    <path
+        android:fillColor="#EAE4DA"
+        android:pathData="M38,61 L70,61 L70,68 L38,68 Z" />
+</vector>

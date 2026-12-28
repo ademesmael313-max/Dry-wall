@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CeilingCraft</string>
+    <string name="app_tagline">Architectural drywall ceiling catalog</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_favorites">Saved</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Splash -->
+    <string name="splash_logo_desc">CeilingCraft layered ceiling logo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_title_1">Curated Ceiling Designs</string>
+    <string name="onboarding_desc_1">Explore modern, coffered, tray, curved, and LED cove drywall ceilings organized by room and style.</string>
+    <string name="onboarding_title_2">Learn Every Build Step</string>
+    <string name="onboarding_desc_2">Follow clear material lists, tool guides, safety tips, and step-by-step how-to videos—even offline.</string>
+    <string name="onboarding_title_3">Plan Your Materials</string>
+    <string name="onboarding_desc_3">Enter your room dimensions in meters to instantly estimate gypsum boards, profiles, hangers, screws, and compound.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_language_label">Language</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_section_storage">Storage</string>
+    <string name="settings_clear_cache">Clear image cache</string>
+    <string name="settings_cache_cleared">Cache cleared</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_version_format">Version %1$s</string>
+    <string name="settings_about_desc">CeilingCraft helps homeowners choose drywall ceiling designs and helps installers plan and build them.</string>
+    <string name="settings_admin_hint">Admin mode unlocked in Phase 5</string>
+
+    <!-- Placeholder screens (filled in Phases 2–5) -->
+    <string name="placeholder_home_title">Discover Ceilings</string>
+    <string name="placeholder_home_body">Featured carousel, room and style chips, and the staggered design grid arrive in Phase 2.</string>
+    <string name="placeholder_search_title">Search Designs</string>
+    <string name="placeholder_search_body">Search by name and filter by room, style, and difficulty arrive in Phase 3.</string>
+    <string name="placeholder_favorites_title">Saved Designs</string>
+    <string name="placeholder_favorites_body">Offline saved favorites arrive in Phase 3.</string>
+    <string name="placeholder_calculator_title">Material Calculator</string>
+    <string name="placeholder_calculator_body">Metric room calculator (boards, profiles, hangers, screws, joint compound) arrives in Phase 3.</string>
+    <string name="placeholder_detail_title">Design Detail</string>
+    <string name="placeholder_detail_body">Photo gallery, video preview, materials, tools, and build steps arrive in Phase 2.</string>
+    <string name="placeholder_video_title">How-to Video</string>
+    <string name="placeholder_video_body">Fullscreen ExoPlayer with speed control and resume position arrives in Phase 2.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings_theme_option">Select %1$s theme</string>
+</resources>
