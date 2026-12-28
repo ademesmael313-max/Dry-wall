@@ -13,6 +13,8 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -30,6 +32,7 @@ import androidx.compose.material.icons.outlined.CheckCircle
 import androidx.compose.material.icons.outlined.WarningAmber
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Share
+import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -43,6 +46,7 @@ import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -61,6 +65,8 @@ import com.ceilingcraft.app.R
 import com.ceilingcraft.app.domain.model.CeilingDesign
 import com.ceilingcraft.app.ui.components.AnimatedFavoriteButton
 import com.ceilingcraft.app.ui.components.CeilingDesignArtwork
+import com.ceilingcraft.app.ui.components.RequestDesignBottomSheet
+import com.ceilingcraft.app.ui.components.springPressFeedback
 import com.ceilingcraft.app.ui.theme.LocalSpacing
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -75,9 +81,34 @@ fun DesignDetailScreen(
     val context = LocalContext.current
     val spacing = LocalSpacing.current
     val design = uiState.design
+    val contactSettings = uiState.contactSettings
+    var showRequestSheet by remember { mutableStateOf(false) }
 
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
+        bottomBar = {
+            if (design != null && contactSettings.hasAnyChannel) {
+                Surface(
+                    color = MaterialTheme.colorScheme.surface,
+                    tonalElevation = 4.dp
+                ) {
+                    Button(
+                        onClick = { showRequestSheet = true },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .navigationBarsPadding()
+                            .padding(horizontal = spacing.md, vertical = spacing.sm)
+                            .heightIn(min = 52.dp)
+                            .springPressFeedback()
+                    ) {
+                        Text(
+                            text = stringResource(R.string.request_this_design_cta),
+                            style = MaterialTheme.typography.labelLarge
+                        )
+                    }
+                }
+            }
+        },
         topBar = {
             TopAppBar(
                 title = {
@@ -456,6 +487,14 @@ fun DesignDetailScreen(
                 }
             }
         }
+    }
+
+    if (showRequestSheet && design != null && contactSettings.hasAnyChannel) {
+        RequestDesignBottomSheet(
+            design = design,
+            contactSettings = contactSettings,
+            onDismiss = { showRequestSheet = false }
+        )
     }
 }
 

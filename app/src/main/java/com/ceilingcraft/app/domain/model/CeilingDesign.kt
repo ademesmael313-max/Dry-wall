@@ -34,6 +34,7 @@ data class BuildStep(
 
 data class CeilingDesign(
     val id: String,
+    val code: String,
     val title: String,
     val description: String,
     val room: RoomCategory,

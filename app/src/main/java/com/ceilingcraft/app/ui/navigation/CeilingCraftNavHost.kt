@@ -27,6 +27,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.ceilingcraft.app.R
 import com.ceilingcraft.app.data.preferences.ThemeMode
+import com.ceilingcraft.app.ui.screens.admin.AdminContactSettingsScreen
 import com.ceilingcraft.app.ui.screens.admin.AdminDashboardScreen
 import com.ceilingcraft.app.ui.screens.admin.AdminDesignFormScreen
 import com.ceilingcraft.app.ui.screens.admin.AdminLoginScreen
@@ -219,7 +220,16 @@ fun CeilingCraftNavHost(
                     },
                     onEditDesign = { id ->
                         navController.navigate(Screen.AdminDesignForm.createRoute(id))
+                    },
+                    onContactSettings = {
+                        navController.navigate(Screen.AdminContactSettings.route)
                     }
+                )
+            }
+
+            composable(Screen.AdminContactSettings.route) {
+                AdminContactSettingsScreen(
+                    onBack = { navController.popBackStack() }
                 )
             }
 

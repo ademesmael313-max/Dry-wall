@@ -15,6 +15,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.Add
+import androidx.compose.material.icons.rounded.ContactPhone
 import androidx.compose.material.icons.rounded.Delete
 import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material3.AlertDialog
@@ -52,7 +53,8 @@ import com.ceilingcraft.app.ui.theme.LocalSpacing
 fun AdminDashboardScreen(
     onBack: () -> Unit,
     onAddDesign: () -> Unit,
-    onEditDesign: (String) -> Unit
+    onEditDesign: (String) -> Unit,
+    onContactSettings: () -> Unit = {}
 ) {
     val spacing = LocalSpacing.current
     val designs = remember { mutableStateListOf<CeilingDesign>().apply { addAll(SampleDesigns.all) } }
@@ -73,6 +75,14 @@ fun AdminDashboardScreen(
                         Icon(
                             imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
                             contentDescription = stringResource(R.string.cd_back)
+                        )
+                    }
+                },
+                actions = {
+                    IconButton(onClick = onContactSettings, modifier = Modifier.size(48.dp)) {
+                        Icon(
+                            imageVector = Icons.Rounded.ContactPhone,
+                            contentDescription = stringResource(R.string.contact_settings_title)
                         )
                     }
                 },
