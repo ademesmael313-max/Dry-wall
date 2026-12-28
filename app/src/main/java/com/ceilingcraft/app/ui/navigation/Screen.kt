@@ -34,6 +34,7 @@ sealed class Screen(val route: String) {
     data object AdminLogin : Screen("admin/login")
     data object AdminDashboard : Screen("admin/dashboard")
     data object AdminContactSettings : Screen("admin/contact-settings")
+    data object DxfImport : Screen("dxf/import")
     data object AdminDesignForm : Screen("admin/design?designId={designId}") {
         fun createRoute(designId: String? = null): String =
             if (designId == null) "admin/design" else "admin/design?designId=$designId"

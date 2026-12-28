@@ -40,6 +40,7 @@ import java.util.Locale
 
 @Composable
 fun CalculatorScreen(
+    onImportDxfClick: () -> Unit = {},
     viewModel: CalculatorViewModel = hiltViewModel()
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
@@ -63,6 +64,15 @@ fun CalculatorScreen(
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )
+
+        Spacer(modifier = Modifier.height(spacing.sm))
+
+        androidx.compose.material3.OutlinedButton(
+            onClick = onImportDxfClick,
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(stringResource(R.string.dxf_open_from_calculator))
+        }
 
         Spacer(modifier = Modifier.height(spacing.md))
 
